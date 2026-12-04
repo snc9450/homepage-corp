@@ -126,6 +126,7 @@ footer .bot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;p
 .dt .who{color:var(--muted);font-size:.9rem;margin:0 0 .8rem}
 .dt ul{margin:0;padding-left:1.1rem;color:var(--ink)}
 .dt li{margin:.15rem 0}
+.dt.c3{grid-template-columns:repeat(3,1fr)}
 .hist{background:var(--soft)}
 .tl{list-style:none;margin:3.5rem 0 0;padding:0;border-left:2px solid var(--navy)}
 .tl li{position:relative;padding:0 0 2.2rem 2rem}
@@ -146,7 +147,7 @@ footer .bot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;p
 .inq .msg{min-height:1.5rem;margin:0;font-weight:500}
 .inq .msg.ok{color:#127a3a}.inq .msg.err{color:#b42318}
 .inq .note{list-style:none;padding:0;margin:2rem 0 0;color:var(--muted);line-height:2}
-@media (max-width:980px){.dt,.inq{grid-template-columns:1fr;gap:0 2rem}.inq{gap:2.5rem}}
+@media (max-width:980px){.dt,.dt.c3,.inq{grid-template-columns:1fr;gap:0 2rem}.inq{gap:2.5rem}}
 .reveal{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s ease}
 .reveal.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}.flow path,.win,.pulse circle{animation:none}}
@@ -251,7 +252,7 @@ footer .bot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;p
 
 <section id="business-detail" style="padding-top:5rem"><div class="w">
   <div class="reveal"><p class="eyebrow">Business detail</p><h3 class="big">사업 영역 상세</h3><p class="lead">모든 시공 계약과 시공은 면허를 가진 중앙난방시설관리가 직접 맡습니다.</p></div>
-  <div class="dt reveal" style="grid-template-columns:repeat(3,1fr)">
+  <div class="dt c3 reveal">
     <article><h4>지역난방 케어</h4><p class="who">아파트 세대·관리사무소</p><ul>
       <li>세대 설비 무상점검 — 사진·증상을 보내 주시면 해결책 또는 견적 회신, 방문은 필요할 때만</li>
       <li>분배기·밸브·배관 진단과 교체, 누수 점검</li>
