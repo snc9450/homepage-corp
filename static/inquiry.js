@@ -18,7 +18,7 @@
     var payload = { form: 'corp-inquiry', kind: d.kind, name: d.name, phone: d.phone, message: d.message, agree: true, page: location.href };
     fetch(c.url.replace(/\/$/, '') + '/rest/v1/leads', {
       method: 'POST',
-      headers: { apikey: c.anon, Authorization: 'Bearer ' + c.anon, 'Content-Type': 'application/json', Prefer: 'return=minimal' },
+      headers: { apikey: c.anon, 'Content-Type': 'application/json', Prefer: 'return=minimal' },
       body: JSON.stringify({ site: 'corp', payload: payload })
     }).then(function (r) {
       if (!r.ok) throw new Error(r.status);
