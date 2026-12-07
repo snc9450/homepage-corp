@@ -15,7 +15,7 @@
     var c = window.ONLOOP || {};
     if (!c.url || !c.anon) return say('온라인 접수를 준비 중입니다. 1577-9450으로 전화 주시면 바로 안내드립니다.', 'err');
     btn.disabled = true; say('보내는 중…');
-    var payload = { form: 'corp-inquiry', kind: d.kind, name: d.name, phone: d.phone, message: d.message, agree: true, page: location.href };
+    var payload = { form: 'corp-inquiry', kind: d.kind, name: d.name, phone: d.phone, message: d.message, agree: true, page: location.href, track: (window.LeadTrack?window.LeadTrack.get():{}) };
     fetch(c.url.replace(/\/$/, '') + '/rest/v1/leads', {
       method: 'POST',
       headers: { apikey: c.anon, 'Content-Type': 'application/json', Prefer: 'return=minimal' },
