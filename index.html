@@ -50,6 +50,7 @@
 .cta-band .btn-row{margin:0}
 </style>
 <script src="/static/track.js" defer></script>
+<link rel="stylesheet" href="/static/v3/v3.css"><script src="/static/v3/v3.js" defer></script><style id="v3-fix">:root{--wrap:1200px}.v3-hero .v3-kinetic{font-size:clamp(34px,5vw,64px)}.v3-hero{padding:32px 0 48px}@media(min-width:1024px){.v3-hero{min-height:0;padding:72px 0}}.v3-group .v3-flow-root{margin-top:var(--s4)}.v3-group .v3-flow-box{margin-top:var(--s3)}.v3-group .svc-sites{margin:var(--s6) 0 var(--s3);font-size:20px}@media(prefers-reduced-motion:reduce){.v3-hero,.v3-hero *,.v3-hero *::before,.v3-hero *::after,.v3-flow li,.v3-flow li::before,.v3-flow li::after{animation:none!important;transition:none!important}}</style>
 </head>
 <body class="v2">
 <a class="skip" href="#main">본문 바로가기</a>
@@ -73,20 +74,19 @@
 </nav>
 
 <main id="main">
-<section class="hero">
-  <div class="wrap">
+<!-- v3hero:start b -->
+<section class="v3-hero v3-hero--b" data-heat aria-labelledby="v3-hero-title">
+  <div class="v3-wrap">
     <div>
-      <span class="label">Warmth, Engineered</span>
-      <h1>따뜻함을 설계하고,<br>끝까지 관리합니다</h1>
-      <p class="lead">난방 현장 18년. 집과 건물의 난방을 진단하고, 시공하고, 기록으로 관리합니다.</p>
-      <div class="btn-row">
-        <a class="btn btn-primary" href="#business">사업 영역 보기<svg class="ic" aria-hidden="true"><use href="/static/icons.svg#i-arrow-right"/></svg></a>
-        <a class="btn btn-ghost" href="tel:1577-9450"><svg class="ic" aria-hidden="true"><use href="/static/icons.svg#i-phone"/></svg>전화 1577-9450</a>
-      </div>
+      <span class="v3-eyebrow">Warmth, Engineered</span>
+      <h1 class="v3-kinetic" id="v3-hero-title"><span class="ln"><span style="--i:0">서울 25개 구,</span></span><span class="ln"><span style="--i:1"><span class="hot">어디든 갑니다.</span></span></span></h1>
+      <p class="v3-lead">난방 현장 18년. 금천본사·강남지사에서 서울·경기·인천의 가정과 아파트 난방을 진단하고, 시공하고, 기록으로 관리합니다.</p>
+      <div class="v3-btns"><a class="v3-btn v3-btn--main" href="#business">사업 영역 보기</a><a class="v3-btn v3-btn--line" href="tel:1577-9450">전화 1577-9450</a></div>
     </div>
-    <div class="hero-art v2-grid" data-v2-grid data-buildings="3" data-lit="4" data-pipe="1" data-seed="11" aria-hidden="true"></div>
+    <div class="v3-hero-side"><ul class="v3-gumap" role="list" aria-label="서울 25개 구 격자 지도"><li class="v3-gu" style="--c:3;--r:0"><span aria-hidden="true">강북</span><span class="v3-sr">강북구</span></li><li class="v3-gu" style="--c:4;--r:0"><span aria-hidden="true">도봉</span><span class="v3-sr">도봉구</span></li><li class="v3-gu" style="--c:5;--r:0"><span aria-hidden="true">노원</span><span class="v3-sr">노원구</span></li><li class="v3-gu" data-on style="--c:1;--r:1;--i:10"><span aria-hidden="true">은평</span><span class="v3-sr">은평구 (켜짐)</span></li><li class="v3-gu" data-on style="--c:2;--r:1;--i:11"><span aria-hidden="true">서대문</span><span class="v3-sr">서대문구 (켜짐)</span></li><li class="v3-gu" style="--c:3;--r:1"><span aria-hidden="true">종로</span><span class="v3-sr">종로구</span></li><li class="v3-gu" style="--c:4;--r:1"><span aria-hidden="true">성북</span><span class="v3-sr">성북구</span></li><li class="v3-gu" style="--c:5;--r:1"><span aria-hidden="true">동대문</span><span class="v3-sr">동대문구</span></li><li class="v3-gu" style="--c:6;--r:1"><span aria-hidden="true">중랑</span><span class="v3-sr">중랑구</span></li><li class="v3-gu" data-on style="--c:0;--r:2;--i:2"><span aria-hidden="true">강서</span><span class="v3-sr">강서구 (켜짐)</span></li><li class="v3-gu" data-on style="--c:1;--r:2;--i:6"><span aria-hidden="true">마포</span><span class="v3-sr">마포구 (켜짐)</span></li><li class="v3-gu" style="--c:2;--r:2"><span aria-hidden="true">용산</span><span class="v3-sr">용산구</span></li><li class="v3-gu" style="--c:3;--r:2"><span aria-hidden="true">중구</span><span class="v3-sr">중구</span></li><li class="v3-gu" style="--c:4;--r:2"><span aria-hidden="true">성동</span><span class="v3-sr">성동구</span></li><li class="v3-gu" style="--c:5;--r:2"><span aria-hidden="true">광진</span><span class="v3-sr">광진구</span></li><li class="v3-gu" style="--c:6;--r:2"><span aria-hidden="true">강동</span><span class="v3-sr">강동구</span></li><li class="v3-gu" data-on style="--c:0;--r:3;--i:5"><span aria-hidden="true">양천</span><span class="v3-sr">양천구 (켜짐)</span></li><li class="v3-gu" data-on style="--c:1;--r:3;--i:4"><span aria-hidden="true">영등포</span><span class="v3-sr">영등포구 (켜짐)</span></li><li class="v3-gu" data-on style="--c:2;--r:3;--i:7"><span aria-hidden="true">동작</span><span class="v3-sr">동작구 (켜짐)</span></li><li class="v3-gu" data-on style="--c:3;--r:3;--i:1"><span aria-hidden="true">서초</span><span class="v3-sr">서초구 (켜짐)</span></li><li class="v3-gu" data-on style="--c:4;--r:3;--i:0"><span aria-hidden="true">강남</span><span class="v3-sr">강남구 (켜짐)</span></li><li class="v3-gu" style="--c:5;--r:3"><span aria-hidden="true">송파</span><span class="v3-sr">송파구</span></li><li class="v3-gu" data-on style="--c:0;--r:4;--i:8"><span aria-hidden="true">구로</span><span class="v3-sr">구로구 (켜짐)</span></li><li class="v3-gu" data-on style="--c:1;--r:4;--i:9"><span aria-hidden="true">금천</span><span class="v3-sr">금천구 (켜짐)</span></li><li class="v3-gu" data-on style="--c:2;--r:4;--i:3"><span aria-hidden="true">관악</span><span class="v3-sr">관악구 (켜짐)</span></li><li class="river" aria-hidden="true"></li></ul><p class="v3-side-cap">색이 켜진 칸: 회사 현장 기록에 많이 나오는 구 12곳(내부 기록 기준일 2026-12-06). 나머지 구도 모두 갑니다.</p></div>
   </div>
 </section>
+<!-- v3hero:end -->
 <!-- s1:start -->
 <style id="s1-css">
 .s1{padding:3.5rem 0 1rem}
@@ -177,13 +177,17 @@
   </div>
 </section>
 
-<section class="section alt" id="business">
+<!-- v3biz:start b -->
+<section class="section alt v3-group" id="business" aria-labelledby="business-t">
   <div class="wrap">
     <div class="section-head reveal">
-      <span class="label">Business · 사업영역</span>
-      <h2>세 가지 사업, 하나의 기술</h2>
-      <p class="lead">고객이 처한 상황에 맞는 팀이 움직입니다.</p>
+      <span class="label">Business · 그룹 구조</span>
+      <h2 id="business-t">보일러 하나부터 단지 전체까지</h2>
+      <p class="lead">보일러부터 지역난방·누수까지, 난방에 관한 일을 한 회사가 맡습니다. 상황에 맞는 팀이 움직이고, 서비스 사이트로 바로 이어집니다.</p>
     </div>
+    <div class="v3-flow-root">중앙난방시설관리 · 대표 송보랑</div>
+    <div class="v3-flow-box"><ol class="v3-flow v3-flow--row" style="--n:5"><li style="--i:0"><a href="https://chn-boiler.pages.dev/"><b>보일러 교체</b><span>가스보일러·각방 온도조절기 비교와 견적, 설치부터 정품등록·A/S까지</span></a></li><li style="--i:1"><b>온수기</b><span>온수 안 나옴·교체 상담, 일산화탄소 경보기 등 안전 자재</span></li><li style="--i:2"><a href="https://chn-heating.pages.dev/"><b>지역난방 분배기</b><span>아파트 세대 분배기·밸브·배관 진단과 교체</span></a></li><li style="--i:3"><b>누수</b><span>원인 지점을 찾아 근본부터 고치는 누수 점검</span></li><li style="--i:4"><b>점검·관리</b><span>작업 뒤 정상 가동을 다시 확인하고 기록으로 남김</span></li></ol></div>
+    <h3 class="svc-sites">서비스 사이트</h3>
     <div class="grid c3">
       <a class="card biz biz-card reveal" href="https://chn-heating.pages.dev/">
         <svg class="ic lg" aria-hidden="true" style="color:var(--accent-ink)"><use href="/static/icons.svg#i-building"/></svg>
@@ -222,6 +226,7 @@
     </div>
   </div>
 </section>
+<!-- v3biz:end -->
 
 <section class="section" id="tech">
   <div class="wrap">
