@@ -78,6 +78,7 @@ body.v3 {
 .v3-h3 { font-size: 20px; font-weight: 700; letter-spacing: -.02em; line-height: 1.4; }
 .v3-eyebrow { display: block; font-size: 13px; font-weight: 650; letter-spacing: .16em; text-transform: uppercase; color: var(--accent-ink); margin-bottom: 12px; }
 .v3-lead { font-size: clamp(17px, 1.6vw, 20px); color: var(--muted); max-width: 46ch; margin: 16px 0 0; }
+.v3-lead .nw { white-space: nowrap; } /* 12/12 숫자+기호가 줄 끝에서 갈라지지 않게 ("+." 혼자 다음 줄 방지) */
 .v3-sec { padding: var(--s6) 0; }
 @media (min-width: 1024px) { .v3-sec { padding: var(--s8) 0; } }
 .v3-sec + .v3-sec { border-top: 1px solid var(--line); }
