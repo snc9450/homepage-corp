@@ -4,14 +4,15 @@
   var f = document.getElementById('inqf'); if (!f) return;
   var msg = f.querySelector('.msg'), btn = f.querySelector('button');
   function say(t, c) { msg.textContent = t; msg.className = 'msg ' + (c || ''); }
+  function bad(n, t) { say(t, 'err'); var el = f.elements[n]; if (el && !el.focus && el[0]) el = el[0]; if (el && el.focus) el.focus(); }
   f.addEventListener('submit', function (e) {
     e.preventDefault();
     var d = {}; new FormData(f).forEach(function (v, k) { d[k] = typeof v === 'string' ? v.trim().slice(0, 2000) : v; });
-    if (!d.kind) return say('문의 종류를 선택해 주세요.', 'err');
-    if (!d.name) return say('회사명 또는 성함을 입력해 주세요.', 'err');
-    if ((d.phone || '').replace(/\D/g, '').length < 9) return say('연락처를 숫자로 정확히 입력해 주세요.', 'err');
-    if (!d.message) return say('내용을 입력해 주세요.', 'err');
-    if (!d.agree) return say('개인정보 수집에 동의해 주세요.', 'err');
+    if (!d.kind) return bad('kind', '문의 종류를 선택해 주세요.');
+    if (!d.name) return bad('name', '회사명 또는 성함을 입력해 주세요.');
+    if ((d.phone || '').replace(/\D/g, '').length < 9) return bad('phone', '연락처를 숫자로 정확히 입력해 주세요.');
+    if (!d.message) return bad('message', '내용을 입력해 주세요.');
+    if (!d.agree) return bad('agree', '개인정보 수집에 동의해 주세요.');
     var c = window.ONLOOP || {};
     if (!c.url || !c.anon) return say('온라인 접수를 준비 중입니다. 1577-9450으로 전화 주시면 바로 안내드립니다.', 'err');
     btn.disabled = true; say('보내는 중…');
