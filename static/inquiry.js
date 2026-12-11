@@ -1,6 +1,9 @@
 /* 대표 홈페이지 제휴·채용 문의 → Supabase leads (site: 'corp')
    static/config.js 의 url·anon 이 비어 있으면 저장하지 않고 전화 안내 */
 (function () {
+  // 신호 약한 곳에서 접수 서버가 대답을 안 하면 12초 뒤 끊고 전화 안내로(상시④ 4호기 12/11, tools/qa/lead_timeout_check.js)
+  function tfetch(u,o,ms){if(!window.AbortController)return fetch(u,o);var a=new AbortController(),t=setTimeout(function(){a.abort()},ms||12000);o=o||{};o.signal=a.signal;return fetch(u,o).then(function(r){clearTimeout(t);return r},function(e){clearTimeout(t);throw e})}
+
   var f = document.getElementById('inqf'); if (!f) return;
   var msg = f.querySelector('.msg'), btn = f.querySelector('button');
   function say(t, c) { msg.textContent = t; msg.className = 'msg ' + (c || ''); }
@@ -17,7 +20,7 @@
     if (!c.url || !c.anon) return say('온라인 접수를 준비 중입니다. 1577-9450으로 전화 주시면 바로 안내드립니다.', 'err');
     btn.disabled = true; say('보내는 중…');
     var payload = { form: 'corp-inquiry', kind: d.kind, name: d.name, phone: d.phone, message: d.message, agree: true, page: location.href, track: (window.LeadTrack?window.LeadTrack.get():{}) };
-    fetch(c.url.replace(/\/$/, '') + '/rest/v1/leads', {
+    tfetch(c.url.replace(/\/$/, '') + '/rest/v1/leads', {
       method: 'POST',
       headers: { apikey: c.anon, 'Content-Type': 'application/json', Prefer: 'return=minimal' },
       body: JSON.stringify({ site: 'corp', payload: payload })
