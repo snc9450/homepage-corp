@@ -329,3 +329,7 @@ html { padding-left: env(safe-area-inset-left, 0px); padding-right: env(safe-are
 }
 @media (max-width: 1023px) { .ftr .ftr-links { gap: 0 20px; } .ftr .ftr-links a { display: inline-flex; align-items: center; min-height: 44px; } } /* 휴대폰 손가락 누름 칸 40→44px (12/8 06시, 12/9 TAP3) */
 @media (max-width: 1023px) { .hdr-logo { min-height: 44px; } main p > a:only-child, main li > a:only-child, main td > a, main dd > a, main .contact-lines a { padding-block: 12px; } main li > a:only-child, main td > a, main dd > a, main .contact-lines a { display: inline-block; max-width: 100%; overflow-wrap: anywhere; vertical-align: middle; } main .tbl.kv td > a:first-child { margin-top: -12px; } main .tbl.kv td > a:last-child { margin-bottom: -12px; } main a.tag { min-height: 44px; align-items: center; } }
+/* brand-ci 1218 */
+.v2 .top .brand::before,.v2 .foot .brand::before{content:"";flex:none;width:29px;height:28px;margin-right:9px;background:url(/static/brand/chn-mark.svg) center/contain no-repeat}
+.hdr-logo .mark{display:inline-block!important;flex:none;width:30px!important;height:28px!important;border-radius:0!important;font-size:0!important;background:url(/static/brand/chn-mark.svg) center/contain no-repeat!important}
+.hdr.band .hdr-logo .mark{background-image:url(/static/brand/chn-mark-white.svg)!important}
