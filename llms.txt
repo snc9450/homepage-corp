@@ -19,3 +19,8 @@
 ## 연락
 - 전화 1577-9450
 - 홈페이지 https://chn-group.pages.dev/
+
+## 전체 쪽 목록 (자동 갱신 — tools/build_sitemaps.py)
+
+### naver2916ab99889228f7924e4e34c341c8ba
+- [](https://chn-group.pages.dev/naver2916ab99889228f7924e4e34c341c8ba.html)
