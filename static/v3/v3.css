@@ -8,32 +8,32 @@
 /* v3 · corp 팔레트 — tools/build_v3.py 가 만든 파일. 직접 고치지 말고 sites/_shared/v3/v3.base.css 를 고친 뒤 다시 실행. */
 :root {
   color-scheme: light;
-  --ink: #0e1a33;
-  --muted: #4a5468;
+  --ink: #0F2A4A;
+  --muted: #526477;
   --card: #ffffff;
-  --line: rgba(14,26,51,.12);
-  --line-strong: rgba(14,26,51,.28);
-  --band: #0e1a33;
+  --line: rgba(15,42,74,.12);
+  --line-strong: rgba(15,42,74,.28);
+  --band: #0F2A4A;
   --band-muted: #b9c3d6;
-  --ftr-bg: #0e1a33;
+  --ftr-bg: #081D34;
   --ftr-ink: #b9c3d6;
   --ftr-strong: #ffffff;
   --hdr-bg-scrolled: rgba(255,255,255,.94);
-  --accent: #e8613c;
-  --accent-strong: #c2461f;
-  --accent-hover: #a93b18;
-  --accent-ink: #b8441f;
-  --band-btn: #e8613c;
-  --band-btn-ink: #0e1a33;
-  --focus: #c2461f;
-  --focus-soft: rgba(232,97,60,.22);
+  --accent: #E86A17;
+  --accent-strong: #B84708;
+  --accent-hover: #9A3B06;
+  --accent-ink: #B84708;
+  --band-btn: #E86A17;
+  --band-btn-ink: #111111;
+  --focus: #B84708;
+  --focus-soft: rgba(232,106,23,.24);
+  --surface: #F4F7FA;
   --bg: #ffffff;
-  --surface: #f5f6f8;
   --win-off: #ffffff;
   --hdr-bg: #ffffff;
-  --pipe-cold: #0e1a33;
-  --pipe-hot: #e8613c;
-  --tile-off: #f5f6f8;
+  --pipe-cold: #0F2A4A;
+  --pipe-hot: #E86A17;
+  --tile-off: #F4F7FA;
   --river: #9fb0c8;
 }
 
