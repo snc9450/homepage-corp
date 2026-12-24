@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="ko" data-site="corp">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<!-- 만든 도구: tools/build_open_home.py · 내용 원본: content/open_home.json — 이 파일을 직접 고치지 마세요 -->
+<title>중앙난방시설관리 — 고장 난 부품보다, 고장 난 이유를 찾습니다 (신규 오픈 미리보기)</title>
+<link rel="icon" href="/static/favicon.png" type="image/png">
+<link rel="stylesheet" href="/static/v3/v3.css">
+<script src="/static/v3/v3.js" defer></script>
+<script src="/static/config.js" defer></script>
+<script src="/static/consent.js" defer></script>
+<script src="/static/form-err.js" defer></script>
+<style id="qk-css-open">
+.qk{padding:1.5rem 0 .5rem}
+.qk .card{background:var(--card,#fff);border:1px solid var(--line);border-radius:16px;padding:1.25rem 1.25rem 1rem;box-shadow:var(--shadow)}
+.qk h2{font-size:1.3rem;line-height:1.3;margin:0 0 .3rem;color:var(--ink)}
+.qk .sub{margin:0 0 1rem;color:var(--muted);font-size:.95rem;line-height:1.6}
+.qk .sub a{color:var(--accent-ink);font-weight:700}
+.qk-grid{display:grid;grid-template-columns:1fr 1.6fr 1fr;gap:1rem 1.25rem;align-items:start}
+.qk fieldset{border:0;margin:0;padding:0;min-width:0}
+.qk legend,.qk .lb{display:block;font-weight:700;font-size:1rem;color:var(--ink);margin:0 0 .45rem;padding:0}
+.qk legend b,.qk .lb b{display:inline-grid;place-items:center;width:1.5rem;height:1.5rem;border-radius:50%;background:var(--ink);color:#fff;font-size:.85rem;margin-right:.35rem}
+.qk select,.qk input[type=tel]{width:100%;min-height:48px;font:inherit;font-size:17px;padding:.6rem .75rem;border:1.5px solid var(--line-strong,#999);border-radius:10px;background:#fff;color:var(--ink)}
+.qk .sym{display:grid;grid-template-columns:repeat(3,1fr);gap:.45rem}
+.qk .sym label{position:relative;display:block}
+.qk .sym input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.qk .sym span{display:flex;align-items:center;justify-content:center;text-align:center;min-height:48px;padding:.35rem .3rem;border:1.5px solid var(--line-strong,#999);border-radius:10px;background:#fff;font-weight:600;font-size:.98rem;line-height:1.25;color:var(--ink)}
+.qk .sym input:checked+span{background:var(--ink);border-color:var(--ink);color:#fff}
+.qk .sym input:focus-visible+span,.qk select:focus-visible,.qk input:focus-visible{outline:3px solid var(--focus,#c2461f);outline-offset:2px}
+.qk .agree{display:flex;gap:.5rem;align-items:flex-start;margin:.7rem 0 .6rem;font-size:.9rem;color:var(--muted);line-height:1.5}
+.qk .agree input{width:22px;height:22px;flex:0 0 22px;margin:0}
+.qk .agree a{color:var(--muted)}
+.qk .qk-send{width:100%;justify-content:center;cursor:pointer;min-height:52px}
+.qk .qk-send[disabled]{opacity:.6}
+.qk .qk-msg{min-height:1.4em;margin:.5rem 0 0;font-size:.95rem;color:var(--muted)}
+.qk .qk-msg.bad{color:#b3261e;font-weight:600}
+.qk .qk-call{display:inline-block;margin-top:.2rem;font-weight:700;color:var(--accent-ink)}
+.qk .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.qk-done{background:var(--card,#fff);border:2px solid var(--ink);border-radius:16px;padding:1.25rem;font-size:1.05rem;line-height:1.6}
+.qk-done strong{font-size:1.2rem}
+.qk-done .qk-warn{border:2px solid #c62828;background:#fff4f4;border-radius:10px;padding:.6rem .8rem}
+@media (max-width:760px){
+ .x-hero .in{padding-top:1rem!important;padding-bottom:1.1rem!important;gap:.5rem!important}
+ .x-hero .art,.x-hero .x-chips,.x-hero .x-cta{display:none!important}
+ .x-hero .k{font-size:.78rem;padding:.4rem .65rem}
+ .x-hero h1{font-size:1.72rem!important;margin:.6rem 0 .5rem!important}
+ .x-hero p.l{font-size:.97rem!important;line-height:1.6!important;margin:0!important}
+ .qk{padding:.75rem 0 .25rem}
+ .qk .card{padding:.9rem .9rem .8rem;border-radius:14px}
+ .qk h2{font-size:1.12rem}
+ .qk .sub{display:none}
+ .qk h2{margin:0 0 .6rem}
+ .qk-grid{grid-template-columns:1fr;gap:.85rem}
+ .qk .sym span{font-size:.95rem}
+}
+</style>
+<style id="o-css">
+.o-urgs{display:grid;gap:12px;padding-top:12px;padding-bottom:4px}
+@media(min-width:900px){.o-urgs{grid-template-columns:1fr 1fr}}
+.o-urg{border:2px solid #b3261e;border-radius:12px;padding:12px 14px;background:#fff;display:grid;gap:8px}
+.o-urg strong{font-size:18px;color:#7a1a14}.o-urg p{margin:0;font-size:16px;line-height:1.6;color:var(--ink)}
+.o-urg-btn{display:flex;align-items:center;justify-content:center;min-height:56px;border-radius:10px;background:#b3261e;color:#fff;font-weight:700;font-size:18px;text-decoration:none}
+.o-urgs a.o-urg-btn{color:#fff}
+.o-qk .qk .sub a,.o-qk .qk-call{display:inline-flex;align-items:center;min-height:44px}.o-qk .qk-call[hidden]{display:none}
+.o-urg-btn:focus-visible,.o-tiles a:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.o-tiles{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:10px;grid-template-columns:1fr}
+@media(min-width:640px){.o-tiles{grid-template-columns:1fr 1fr}}@media(min-width:1024px){.o-tiles{grid-template-columns:repeat(4,1fr)}}
+.o-tiles a{display:grid;gap:6px;min-height:56px;height:100%;box-sizing:border-box;padding:16px 18px;border:1.5px solid var(--line-strong);border-radius:14px;background:var(--card);color:var(--ink);text-decoration:none}
+.o-tiles a:hover{border-color:var(--accent-strong)}
+.o-tiles b{font-size:18px}.o-tiles span{font-size:15px;line-height:1.55;color:var(--muted)}
+.o-start{display:grid;gap:20px;margin-top:24px}@media(min-width:1024px){.o-start{grid-template-columns:1fr 1.25fr;align-items:start}}
+.o-call{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.o-big{width:100%;justify-content:center;min-height:60px;font-size:20px;box-sizing:border-box}
+.o-call h3{font-size:18px;margin:20px 0 10px}
+.o-photos{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.o-photos li{display:flex;gap:12px;align-items:flex-start}
+.o-photos li>b{flex:0 0 32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:#fff;font-size:15px}
+.o-photos strong{display:block;font-size:17px}.o-photos span{font-size:15px;color:var(--muted);line-height:1.5}
+.o-tiles--2{margin:0}@media(min-width:1024px){.o-tiles--2{grid-template-columns:1fr 1fr}}
+.o-note{font-size:14px;color:var(--muted);line-height:1.6;margin:14px 0 0}
+.o-qk .qk{padding:0}.o-qk .qk-grid{grid-template-columns:1fr}
+.o-trust{display:grid;gap:12px;margin:24px 0 0;grid-template-columns:1fr}@media(min-width:768px){.o-trust{grid-template-columns:repeat(4,1fr)}}.o-trust--n{grid-template-columns:1fr}@media(min-width:640px){.o-trust--n{grid-template-columns:1fr 1fr}}@media(min-width:1024px){.o-trust--n{grid-template-columns:repeat(3,1fr)}}
+.o-trust div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.o-trust dt{font-size:14px;color:var(--muted);margin-bottom:6px}.o-trust dd{margin:0;font-size:17px;font-weight:650;line-height:1.45;color:var(--ink)}
+.qk select,.qk input[type=tel]{box-sizing:border-box}
+.o-preview{background:#0e1a33;color:#fff;font-size:13px;text-align:center;padding:6px 12px}
+.v3-hero .v3-kinetic{font-size:clamp(32px,4vw,54px)}
+body.v3{padding-bottom:76px}@media(min-width:1024px){body.v3{padding-bottom:0}}
+</style>
+<script src="/static/track.js" defer></script>
+</head>
+<body class="v3">
+<div class="o-preview">신규 오픈 미리보기 — 대표님 확인 전 화면입니다(검색에 나오지 않음)</div>
+<a class="v3-skip" href="#main">본문 바로가기</a>
+<header class="v3-hdr">
+  <div class="v3-wrap">
+    <a class="v3-logo" href="/" aria-label="중앙난방시설관리 처음으로"><svg class="v3-logo-mark" viewBox="0 0 26 26" aria-hidden="true"><rect x="1" y="1" width="24" height="24" rx="6" fill="var(--ink)"/><path d="M7 17V9h4v8M15 17V9h4v8" stroke="var(--pipe-hot)" stroke-width="2" fill="none"/></svg><span>중앙난방시설관리</span></a>
+    <nav class="v3-nav" aria-label="주 메뉴"><a href="#find">회사 확인</a><a href="#how">일하는 방식</a><a href="#start">문의</a><a href="/#location">오시는 길</a></nav>
+    <a class="v3-btn v3-btn--main v3-hdr-tel" href="tel:1577-9450"><svg class="v3-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span>1577-9450</span></a>
+    <details class="v3-menu"><summary aria-label="메뉴 열기"><svg class="v3-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary>
+      <nav class="v3-menu-panel" aria-label="휴대폰 메뉴"><a href="#find">회사 확인</a><a href="#how">일하는 방식</a><a href="#start">문의</a><a href="/#location">오시는 길</a></nav></details>
+  </div>
+</header>
+
+<div class="o-urgs v3-wrap" aria-label="긴급 안내"><div class="o-urg" role="note"><strong>가스 냄새가 나거나 일산화탄소 경보가 울리나요?</strong><p>가스 콕·중간밸브를 잠그고, 창문을 열고, 전기 스위치는 건드리지 말고 집 밖으로 나가 119 또는 가스 공급처에 연락하세요. 안전 확인 뒤 보일러 점검은 <a href="tel:1577-9450" class="tel-auto" style="white-space:nowrap;color:inherit;text-decoration:underline">1577-9450</a>으로 접수합니다.</p><a class="o-urg-btn" href="tel:119">지금 119 신고</a></div><div class="o-urg" role="note"><strong>물이 새거나 배관이 얼었나요?</strong><p>수도·난방 밸브부터 잠그고 바로 전화 주세요. 얼었을 때는 끓는 물·불로 녹이지 마시고, 보일러 전원은 켜 두세요.</p><a class="o-urg-btn" href="tel:1577-9450">지금 전화 1577-9450</a></div></div>
+<main id="main">
+<section class="v3-hero v3-hero--b" data-heat aria-labelledby="v3-hero-title">
+  <div class="v3-wrap">
+    <div>
+      <span class="v3-eyebrow">Warmth, Engineered · 난방 시공·관리 전문</span>
+      <h1 class="v3-kinetic" id="v3-hero-title"><span class="ln"><span style="--i:0">고장 난 부품보다,</span></span><span class="ln"><span style="--i:1">고장 난 이유를</span></span><span class="ln"><span style="--i:2"><span class="hot">찾습니다.</span></span></span></h1>
+      <p class="v3-lead">보일러·지역난방 분배기·배관·온수기를 한 팀이 함께 봅니다. 세대 설비부터 기계실·대용량 설비까지, 받는 곳이 적은 공사를 주로 맡아 왔습니다. 모든 시공 계약과 시공은 면허를 가진 중앙난방시설관리가 직접 맡습니다.</p>
+      <div class="v3-btns"><a class="v3-btn v3-btn--main" href="tel:1577-9450">전화 1577-9450</a><a class="v3-btn v3-btn--line" href="/#about">회사 개요 보기</a></div>
+    </div>
+    <div class="v3-hero-side"><ul class="v3-gumap" role="list" aria-label="서울 25개 구 격자 지도"><li class="v3-gu" style="--c:3;--r:0"><span aria-hidden="true">강북</span><span class="v3-sr">강북구</span></li><li class="v3-gu" style="--c:4;--r:0"><span aria-hidden="true">도봉</span><span class="v3-sr">도봉구</span></li><li class="v3-gu" style="--c:5;--r:0"><span aria-hidden="true">노원</span><span class="v3-sr">노원구</span></li><li class="v3-gu" data-on style="--c:1;--r:1;--i:10"><span aria-hidden="true">은평</span><span class="v3-sr">은평구 (켜짐)</span></li><li class="v3-gu" data-on style="--c:2;--r:1;--i:11"><span aria-hidden="true">서대문</span><span class="v3-sr">서대문구 (켜짐)</span></li><li class="v3-gu" style="--c:3;--r:1"><span aria-hidden="true">종로</span><span class="v3-sr">종로구</span></li><li class="v3-gu" style="--c:4;--r:1"><span aria-hidden="true">성북</span><span class="v3-sr">성북구</span></li><li class="v3-gu" style="--c:5;--r:1"><span aria-hidden="true">동대문</span><span class="v3-sr">동대문구</span></li><li class="v3-gu" style="--c:6;--r:1"><span aria-hidden="true">중랑</span><span class="v3-sr">중랑구</span></li><li class="v3-gu" data-on style="--c:0;--r:2;--i:2"><span aria-hidden="true">강서</span><span class="v3-sr">강서구 (켜짐)</span></li><li class="v3-gu" data-on style="--c:1;--r:2;--i:6"><span aria-hidden="true">마포</span><span class="v3-sr">마포구 (켜짐)</span></li><li class="v3-gu" style="--c:2;--r:2"><span aria-hidden="true">용산</span><span class="v3-sr">용산구</span></li><li class="v3-gu" style="--c:3;--r:2"><span aria-hidden="true">중구</span><span class="v3-sr">중구</span></li><li class="v3-gu" style="--c:4;--r:2"><span aria-hidden="true">성동</span><span class="v3-sr">성동구</span></li><li class="v3-gu" style="--c:5;--r:2"><span aria-hidden="true">광진</span><span class="v3-sr">광진구</span></li><li class="v3-gu" style="--c:6;--r:2"><span aria-hidden="true">강동</span><span class="v3-sr">강동구</span></li><li class="v3-gu" data-on style="--c:0;--r:3;--i:5"><span aria-hidden="true">양천</span><span class="v3-sr">양천구 (켜짐)</span></li><li class="v3-gu" data-on style="--c:1;--r:3;--i:4"><span aria-hidden="true">영등포</span><span class="v3-sr">영등포구 (켜짐)</span></li><li class="v3-gu" data-on style="--c:2;--r:3;--i:7"><span aria-hidden="true">동작</span><span class="v3-sr">동작구 (켜짐)</span></li><li class="v3-gu" data-on style="--c:3;--r:3;--i:1"><span aria-hidden="true">서초</span><span class="v3-sr">서초구 (켜짐)</span></li><li class="v3-gu" data-on style="--c:4;--r:3;--i:0"><span aria-hidden="true">강남</span><span class="v3-sr">강남구 (켜짐)</span></li><li class="v3-gu" style="--c:5;--r:3"><span aria-hidden="true">송파</span><span class="v3-sr">송파구</span></li><li class="v3-gu" data-on style="--c:0;--r:4;--i:8"><span aria-hidden="true">구로</span><span class="v3-sr">구로구 (켜짐)</span></li><li class="v3-gu" data-on style="--c:1;--r:4;--i:9"><span aria-hidden="true">금천</span><span class="v3-sr">금천구 (켜짐)</span></li><li class="v3-gu" data-on style="--c:2;--r:4;--i:3"><span aria-hidden="true">관악</span><span class="v3-sr">관악구 (켜짐)</span></li><li class="river" aria-hidden="true"></li></ul><p class="v3-side-cap">색이 켜진 칸: 회사 현장 기록에 많이 나오는 구 12곳(내부 기록 기준일 2026-12-06). 나머지 구도 모두 갑니다.</p></div>
+  </div>
+</section>
+
+<section class="v3-sec" id="find" aria-labelledby="find-t"><div class="v3-wrap"><span class="v3-eyebrow">① 거래 전에 확인</span><h2 class="v3-h2" id="find-t">무엇이 궁금하신가요?</h2><p class="v3-lead">거래 전에 확인하시는 것들을 한곳에 모았습니다. 더 궁금하시면 대표번호로 물어보셔도 됩니다.</p><ul class="o-tiles" role="list"><li><a href="#trust"><b>면허·보험</b><span>가스시설시공업 2종 · 난방시공업 2종 면허, 영업배상 1억 원 · 가스사고 배상 3억 원(매년 갱신)</span></a></li><li><a href="/#about"><b>회사 개요</b><span>상호·대표·본사·지사·서비스 지역</span></a></li><li><a href="#how"><b>일하는 방식</b><span>모든 현장은 같은 순서와 같은 기록으로 진행됩니다</span></a></li><li><a href="/#business"><b>사업 영역</b><span>보일러 교체 · 온수기 · 지역난방 분배기 · 누수 · 점검·관리</span></a></li><li><a href="/#location"><b>오시는 길</b><span>금천본사 · 강남지사 — 방문 전 대표번호로 먼저 연락 주세요</span></a></li><li><a href="/#inquiry"><b>제휴·채용</b><span>설비·인테리어 업체 제휴, 관리사무소 협력, 기술자 채용 문의</span></a></li></ul></div></section>
+<section class="v3-sec" id="how" aria-labelledby="how-t">
+  <div class="v3-wrap">
+    <span class="v3-eyebrow">② 일하는 방식</span>
+    <h2 class="v3-h2" id="how-t">일하는 방식이 곧 품질입니다</h2>
+    <p class="v3-lead">모든 현장은 같은 순서와 같은 기록으로 진행됩니다. 누가, 언제, 무엇을 했는지 남기기 때문에 다음 방문이 더 정확해집니다.</p>
+    <div class="v3-flow-box"><ol class="v3-flow v3-flow--row" style="--n:4"><li style="--i:0"><b>방문 전 연락</b><span>도착 시간을 미리 알리고, 담당 팀장이 직접 방문합니다.</span></li><li style="--i:1"><b>사진으로 설명</b><span>진단한 상태를 사진 리포트로 보여 드리고 필요한 작업만 말씀드립니다.</span></li><li style="--i:2"><b>추가 비용은 시공 전 동의</b><span>설명드린 범위를 넘는 작업은 금액을 먼저 안내하고 동의를 받습니다.</span></li><li style="--i:3"><b>이력과 보증 등록</b><span>정상 가동을 확인한 뒤 시공 이력과 보증을 등록해 관리합니다.</span></li></ol></div>
+  </div>
+</section>
+
+<section class="v3-sec" id="start" aria-labelledby="start-t"><div class="v3-wrap"><span class="v3-eyebrow">③ 문의</span><h2 class="v3-h2" id="start-t">어떤 일이든, 대표번호 하나로</h2><p class="v3-lead">세대 점검, 보일러 교체, 관리사무소 정기 관리 모두 <a href="tel:1577-9450" class="tel-auto" style="white-space:nowrap;color:inherit;text-decoration:underline">1577-9450</a> 에서 받습니다.</p><div class="o-start"><div class="o-call"><a class="v3-btn v3-btn--main o-big" href="tel:1577-9450">전화 1577-9450</a><p class="o-note">문의 응대를 위해 이름·연락처·내용을 수집하며, 처리 후 3년 보관 뒤 파기합니다. 가스 냄새가 나면 전화보다 먼저 위의 빨간 상자대로 하세요.</p></div><ul class="o-tiles o-tiles--2" role="list"><li><a href="https://chn-heating.pages.dev/free-check/"><b>세대 점검</b><span>무상점검 신청</span></a></li><li><a href="https://chn-boiler.pages.dev/replace/"><b>보일러 견적</b><span>보일러 3분 견적</span></a></li><li><a href="https://chn-heating.pages.dev/office/"><b>관리사무소</b><span>관리사무소 상담</span></a></li><li><a href="/#inquiry"><b>제휴·채용</b><span>문의 남기기</span></a></li></ul></div></div></section>
+<section class="v3-sec" id="after" aria-labelledby="after-t">
+  <div class="v3-wrap">
+    <span class="v3-eyebrow">④ 서비스 사이트</span>
+    <h2 class="v3-h2" id="after-t">하는 일에 따라 이어지는 곳</h2>
+    <p class="v3-lead">상황에 맞는 팀이 움직이고, 서비스 사이트로 바로 이어집니다.</p>
+    <div class="v3-flow-box"><ol class="v3-flow v3-flow--row" style="--n:3"><li style="--i:0"><a href="https://chn-heating.pages.dev/"><b>지역난방 케어</b><span>아파트 세대·관리사무소 — 분배기·밸브·배관 진단과 교체, 누수 점검</span></a></li><li style="--i:1"><a href="https://chn-boiler.pages.dev/"><b>보일러 · 자재 총판</b><span>가정·아파트 세대 — 가스보일러·온수기·각방 온도조절기 비교와 견적</span></a></li><li style="--i:2"><a href="https://chn-boiler.pages.dev/register/"><b>정품등록·A/S</b><span>설치한 제품의 정품 등록과 A/S 안내</span></a></li></ol></div>
+  </div>
+</section>
+
+<section class="v3-sec v3-stats" id="records" aria-labelledby="records-t">
+  <div class="v3-wrap">
+    <span class="v3-eyebrow">현장 기록</span>
+    <h2 class="v3-h2" id="records-t">말보다 기록이 많은 회사</h2>
+    <dl class="v3-stats-grid"><div class="v3-stat"><dt>현장 기록 (2016~2026)</dt><dd><span class="num" data-count="27000">27,000</span><small>건+</small></dd><span class="bar" style="--p:1" aria-hidden="true"></span></div><div class="v3-stat"><dt>현장 사진 기록</dt><dd><span class="num" data-count="114000">114,000</span><small>장+</small></dd><span class="bar" style="--p:1" aria-hidden="true"></span></div><div class="v3-stat"><dt>상담 통화 기록</dt><dd><span class="num" data-count="20000">20,000</span><small>건+</small></dd><span class="bar" style="--p:1" aria-hidden="true"></span></div></dl>
+    <p class="v3-note">회사 안에 쌓인 현장 기록·사진·상담 통화 기록을 센 숫자입니다(2026-12-06 기준, 천 단위 내림). 시공 건수가 아닙니다.</p>
+  </div>
+</section>
+
+<section class="v3-sec" id="trust" aria-labelledby="trust-t"><div class="v3-wrap"><span class="v3-eyebrow">믿고 맡길 근거</span><h2 class="v3-h2" id="trust-t">면허·보험·특허·고객정보</h2><dl class="o-trust o-trust--n"><div><dt>시공 면허</dt><dd>가스시설시공업 2종 · 난방시공업 2종</dd></div><div><dt>배상책임보험</dt><dd>영업배상 1억 원 · 가스사고 배상 3억 원 (매년 갱신)</dd></div><div><dt>특허</dt><dd>특허 제10-1765010호 휴대용 배관청소 어셈블리</dd></div><div><dt>고객정보</dt><dd>문의 응대를 위해 이름·연락처·내용을 수집하며, 처리 후 3년 보관 뒤 파기</dd></div><div><dt>업력</dt><dd>대표·기술진 난방 현장 20년</dd></div><div><dt>보증</dt><dd>제품 제조사 3년 · 시공 서비스 6개월</dd></div></dl></div></section>
+<section class="v3-band" aria-labelledby="v3-band-t">
+  <div class="v3-wrap">
+    <div><h2 id="v3-band-t">설비·인테리어 업체이신가요?</h2><p>설비·인테리어 업체 제휴, 관리사무소 협력 문의를 남겨 주세요. 담당자가 확인 후 연락드립니다.</p></div>
+    <a class="v3-btn v3-btn--main" href="/#inquiry">제휴 문의</a>
+  </div>
+</section>
+
+</main>
+<footer class="v3-ftr">
+  <div class="v3-wrap">
+    <div class="v3-ftr-top">
+      <div class="v3-ftr-name">중앙난방시설관리</div>
+      <nav class="v3-ftr-links" aria-label="바닥 메뉴"><a href="/#about">회사소개</a><a href="/#inquiry">제휴·채용 문의</a><a href="https://chn-heating.pages.dev/">지역난방 케어</a><a href="https://chn-heating.pages.dev/privacy/">개인정보처리방침</a></nav>
+    </div>
+    <dl><dt>상호</dt><dd>중앙난방시설관리 · 대표 송보랑</dd><dt>주소</dt><dd>서울 금천구 시흥대로 50 (금천본사) · 서울 서초구 강남대로23길 23 (강남지사)</dd><dt>대표번호</dt><dd><a href="tel:1577-9450" class="tel-auto" style="white-space:nowrap;color:inherit;text-decoration:underline">1577-9450</a> · 서울·경기·인천 전 지역</dd><dt>면허</dt><dd>가스시설시공업 2종 · 난방시공업 2종</dd></dl>
+    <p class="v3-ftr-rel">관련 회사: <a href="https://yoon-snc.pages.dev/">주식회사 윤에스엔씨</a> (자재 B2B · ONLOOP)</p>
+    <p>© 중앙난방시설관리</p>
+  </div>
+</footer>
+
+<nav class="v3-callbar" aria-label="빠른 연락">
+  <a class="v3-btn v3-btn--main" href="tel:1577-9450">전화 1577-9450</a><a class="v3-btn v3-btn--line" href="#start">문의 안내</a>
+</nav>
+
+</body>
+</html>
